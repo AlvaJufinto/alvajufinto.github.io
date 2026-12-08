@@ -43,6 +43,7 @@ pubDate: 2026-06-15
 isDraft: false
 ---
 import Banner from "@/components/ui/Banner.astro";
+import MarginNote from "@/components/ui/MarginNote.astro";
 import Overview from "@/content/work/laperbang/overview.png"
 import EmbeddedPresentation from "@/components/ui/EmbeddedPresentation.astro"
 import { Image } from "astro:assets"
@@ -51,8 +52,10 @@ import { Image } from "astro:assets"
    You can see a whole article talking about the detailed architecture of LaperBang <a href="/blog/2026/june/how-i-built-laper-bang-backend-architecture/" target="_blank" rel="noopener noreferrer">HERE</a>, but I will focus more on general brief in this section.
 </Banner>
 
+<MarginNote id="creative-note-2" side="left" lead="02 / The long version" anchor="prev" arrowTop="14px">The idea first, the code in the article.</MarginNote>
 
-# LaperBang Overview
+
+## LaperBang Overview
 
 LaperBang is a location-based food discovery and vendor calling platform.
 
@@ -134,9 +137,13 @@ The main flow:
 7. Vendor decides whether to accept or reject.
 8. Customer receives realtime updates from the vendor location.
 
+<MarginNote id="creative-note-3" side="right" lead="03 / Step five" anchor="prev" arrowTop="152px">Step 5 is the whole idea.</MarginNote>
+
 <EmbeddedPresentation link="https://www.canva.com/design/DAHMjNyCmqI/aUyDJbae5yPNYsamJIJRpg/view?embed" />
 
 ## Why DBSCAN?
+
+<MarginNote id="creative-note-4" side="left" lead="04 / Not K-Means" anchor="prev" arrowTop="4px">DBSCAN, because nobody pre-counts hunger.</MarginNote>
 
 Traditional clustering methods like K-Means require knowing the number of clusters beforehand.
 

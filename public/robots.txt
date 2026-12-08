@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alvajufinto.vercel.app/sitemap-index.xml
+Sitemap: https://alvajufinto.github.io/sitemap-index.xml

@@ -1,8 +1,10 @@
 ---
 import { SITE_DESCRIPTION, SITE_TITLE, SOCIALS } from "@/consts";
 import BaseHead from "@/components/ui/BaseHead.astro";
+import ColumnMeasure from "@/components/ui/ColumnMeasure.astro";
 import Header from "@/components/ui/Header.astro";
 import Footer from "@/components/ui/Footer.astro";
+import MarginNote from "@/components/ui/MarginNote.astro";
 import { Icon } from "astro-icon/components";
 
 const achievements = [
@@ -11,7 +13,7 @@ const achievements = [
     title: "1st Place — Garuda Hacks 7.0",
     subtitle: "Agriculture & Food Systems",
     description:
-      "Won Garuda Hacks 7.0 Hackathon (Agriculture & Food Systems Track) with Harvey, a decision-support system that helps irrigation managers prioritize water distribution and allocate scarce water resources more effectively.",
+      "Built Harvey, a decision-support system for irrigation managers. It helps prioritize water distribution when water resources are limited.",
   },
   {
     year: "2026",
@@ -25,7 +27,7 @@ const achievements = [
     title: "4th Place — GEMASTIK XVIII 2025",
     subtitle: "Software Development",
     description:
-      "Represented BINUS University at the national finals with TemanNelayan, combining software engineering, data analysis, and marine data to help small-scale fishermen identify safer fishing zones.",
+      "Represented BINUS University at the national finals with TemanNelayan, a project combining software engineering and marine data analysis to help small-scale fishermen identify safer fishing zones.",
   },
   {
     year: "2025",
@@ -37,7 +39,8 @@ const achievements = [
 ];
 ---
 
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark" data-proportion="golden">
   <head>
     <BaseHead title={`${SITE_TITLE} | About`} description={SITE_DESCRIPTION} />
   </head>
@@ -45,247 +48,253 @@ const achievements = [
   <body>
     <Header />
 
-    <main class="custom-container">
-      <section class="prose prose-slate max-w-none">
-        <!-- Hero -->
-        <div class="mb-12">
-          <div
-            class="flex flex-col gap-8 md:flex-row md:items-start md:justify-between"
-          >
-            <div class="max-w-3xl">
-              <h1
-                class="font-primary text-3xl font-bold tracking-tight text-slate-900"
-              >
-                A brief description.
-              </h1>
+    <main id="main" class="folio">
+      <ColumnMeasure />
 
-              <p
-                class="font-secondary mt-4 text-base leading-relaxed text-slate-600"
-              >
-                Builder and problem solver. I like turning real problems into
-                things that people can actually use.
-              </p>
-            </div>
-          </div>
+      <section class="section">
+        <h1 class="display-text">A little about me.</h1>
+
+        <p class="body-copy mt-5">
+          I build software, experiment with ideas, and occasionally get carried
+          away with figuring out how things work.
+        </p>
+
+        <MarginNote
+          id="creative-note-1"
+          side="right"
+          lead="01 / The short version"
+          anchor="prev"
+          arrowTop="8px"
+        >
+          That's pretty much it.
+        </MarginNote>
+      </section>
+
+      <!-- About -->
+      <section class="section">
+        <h2 class="section-title">About me.</h2>
+
+        <div class="body-copy mt-5 space-y-4">
+          <p>
+            I'm a Computer Science student and software engineer. Over the past
+            few years, I've worked on web applications, internal tools, and
+            projects that go beyond the usual web stack.
+          </p>
+
+          <p>
+            Some of that work has involved machine learning, data, and hardware.
+            I enjoy working across the stack, but I'm also interested in
+            understanding the problem itself: who's dealing with it, what they
+            actually need, and whether what I build helps.
+          </p>
+
+          <p>
+            I haven't settled on one particular field, and I'm not in a hurry
+            to. Software engineering is where I started, but I'm curious about
+            the different ways technology can be used to solve problems.
+          </p>
         </div>
 
-        <hr class="line" />
+        <MarginNote
+          id="creative-note-2"
+          side="left"
+          lead="02 / Still exploring"
+          anchor="prev"
+          arrowTop="10px"
+        >
+          Haven't picked just one lane.
+        </MarginNote>
+      </section>
 
-        <div class="pt-12">
-          <!-- About -->
-          <section class="mb-20">
-            <h2 class="font-primary mb-6 text-3xl font-semibold text-slate-900">
-              About me.
-            </h2>
+      <!-- How I Build -->
+      <section class="section">
+        <h2 class="section-title">How I work.</h2>
 
-            <div class="max-w-3xl space-y-5">
-              <p class="font-secondary leading-relaxed text-slate-700">
-                I'm a Computer Science student who enjoys making things. Most of
-                the time, that means writing software, but I've never been
-                particularly interested in technology for its own sake.
-              </p>
+        <div class="body-copy mt-5 space-y-4">
+          <p>
+            I usually learn by building. A project tends to teach me things
+            tutorials don't: vague requirements, unexpected edge cases,
+            technical trade-offs, and all the little things that come up once
+            someone actually has to use the software.
+          </p>
 
-              <p class="font-secondary leading-relaxed text-slate-700">
-                What interests me is the problem on the other side of it:
-                understanding what someone actually needs, figuring out what
-                might help, and turning that idea into something real. Sometimes
-                that's a web application. Sometimes it's an AI system, a data
-                model, a hardware project, or a solution that has little to do
-                with code at all.
-              </p>
+          <p>
+            Before I start coding, I try to understand what needs fixing. Then I
+            build, test, and adjust things as I go. I care about the
+            implementation, but there's not much point polishing something that
+            doesn't solve the right problem.
+          </p>
 
-              <p class="font-secondary leading-relaxed text-slate-700">
-                I enjoy working across disciplines because useful solutions
-                rarely fit neatly into one of them. Building something often
-                means understanding technology, design, business, data, and most
-                importantly, the people who will eventually use it.
-              </p>
-            </div>
-          </section>
-
-          <!-- How I Build -->
-          <section class="mb-20">
-            <h2 class="font-primary mb-6 text-3xl font-semibold text-slate-900">
-              How I build.
-            </h2>
-
-            <div class="max-w-3xl space-y-5">
-              <p class="font-secondary leading-relaxed text-slate-700">
-                I learn by building. Reading and studying are important, but
-                there is something different about trying to make an idea work
-                in the real world. That's where assumptions become obvious, edge
-                cases appear, and the things I thought I understood turn out to
-                be slightly wrong.
-              </p>
-
-              <p class="font-secondary leading-relaxed text-slate-700">
-                I usually start by understanding the problem before deciding on
-                the solution. From there, I like to build, test what I can,
-                learn from what breaks, and keep refining the idea. The
-                technology is part of the process, not the destination.
-              </p>
-
-              <p class="font-secondary leading-relaxed text-slate-700">
-                I'm still learning, and that's probably why I enjoy building so
-                much. Every project gives me another excuse to learn something I
-                didn't know before.
-              </p>
-            </div>
-          </section>
-
-          <!-- Selected Recognition -->
-          <section class="mb-20">
-            <div class="mb-8 flex items-baseline justify-between gap-4">
-              <h2 class="font-primary text-3xl font-semibold text-slate-900">
-                Selected recognition.
-              </h2>
-
-              <span class="font-secondary text-sm text-slate-500">
-                2025–2026
-              </span>
-            </div>
-
-            <div class="space-y-0 border-t border-slate-200">
-              {
-                achievements.map((achievement) => (
-                  <article class="grid gap-4 border-b border-slate-200 py-7 md:grid-cols-[80px_1fr]">
-                    <span class="font-secondary text-sm font-medium text-slate-500">
-                      {achievement.year}
-                    </span>
-
-                    <div>
-                      <h3 class="font-primary text-xl font-semibold text-slate-900">
-                        {achievement.title}
-                      </h3>
-
-                      <p class="font-secondary mt-1 text-sm font-semibold text-slate-600">
-                        {achievement.subtitle}
-                      </p>
-
-                      <p class="font-secondary mt-3 max-w-3xl leading-relaxed text-slate-700">
-                        {achievement.description}
-                      </p>
-                    </div>
-                  </article>
-                ))
-              }
-            </div>
-          </section>
-
-          <!-- Writing -->
-          <section class="mb-20">
-            <h2 class="font-primary mb-6 text-3xl font-semibold text-slate-900">
-              What I write about.
-            </h2>
-
-            <p
-              class="font-secondary mb-8 max-w-3xl leading-relaxed text-slate-700"
-            >
-              This website is also where I keep track of what I'm learning and
-              thinking about. Not everything belongs in a project README.
-            </p>
-
-            <div class="grid gap-6 md:grid-cols-3">
-              <article class="border border-slate-200 bg-slate-50 p-6">
-                <h3
-                  class="font-primary mb-3 text-xl font-semibold text-slate-900"
-                >
-                  Technology
-                </h3>
-
-                <p class="font-secondary leading-relaxed text-slate-700">
-                  Things I'm learning, building, and noticing in technology,
-                  from software development and AI to broader changes in how
-                  people create and work with technology.
-                </p>
-              </article>
-
-              <article class="border border-slate-200 bg-slate-50 p-6">
-                <h3
-                  class="font-primary mb-3 text-xl font-semibold text-slate-900"
-                >
-                  Life
-                </h3>
-
-                <p class="font-secondary leading-relaxed text-slate-700">
-                  Personal reflections, experiences, questions, and whatever
-                  else seems worth thinking about for a little longer than a
-                  passing thought.
-                </p>
-              </article>
-
-              <article class="border border-slate-200 bg-slate-50 p-6">
-                <h3
-                  class="font-primary mb-3 text-xl font-semibold text-slate-900"
-                >
-                  Faith
-                </h3>
-
-                <p class="font-secondary leading-relaxed text-slate-700">
-                  Reflections on my Catholic faith, liturgy, doctrine, and the
-                  ongoing process of figuring out what it means to actually live
-                  what I believe.
-                </p>
-              </article>
-            </div>
-          </section>
-
-          <!-- Beyond Building -->
-          <section class="mb-20">
-            <h2 class="font-primary mb-6 text-3xl font-semibold text-slate-900">
-              Outside of building things.
-            </h2>
-
-            <div class="max-w-3xl space-y-5">
-              <p class="font-secondary leading-relaxed text-slate-700">
-                Technology is a big part of my life, but thankfully, not all of
-                it. I'm also a pianist and organist, and I've spent quite a bit
-                of time playing music, especially in the context of Catholic
-                liturgy.
-              </p>
-
-              <p class="font-secondary leading-relaxed text-slate-700">
-                My Catholic faith is another important part of who I am. It
-                naturally finds its way into some of my writing, especially when
-                I'm trying to make sense of questions that don't have a
-                particularly convenient Stack Overflow answer.
-              </p>
-            </div>
-          </section>
-
-          <!-- Language -->
-          <section class="mb-16 border-l-4 border-slate-400 bg-slate-50 p-5">
-            <p class="font-secondary text-sm leading-relaxed text-slate-700">
-              <span class="font-semibold text-slate-900"
-                >About the writing:</span
-              >
-              I write in both English and Indonesian. I use whichever language feels
-              more natural for the subject and the idea I'm trying to express.
-            </p>
-          </section>
-
-          <!-- Connect -->
-          <section class="border-t border-slate-200 pt-10">
-            <h2 class="font-primary mb-6 text-2xl font-semibold text-slate-900">
-              Let's connect
-            </h2>
-
-            <div class="flex flex-wrap gap-3">
-              {SOCIALS.map((social) => (
-                  <a
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="font-secondary inline-flex items-center justify-center gap-2 border-2 border-slate-400 px-4 py-2 font-semibold text-slate-900 transition-colors hover:bg-slate-100"
-                  >
-                    <Icon name={social.icon} class="h-4 w-4" />
-                    {social.label}
-                  </a>
-                ))
-              }
-            </div>
-          </section>
+          <p>
+            There's still plenty I don't know. That's part of why I keep
+            building things. There's always something else to figure out.
+          </p>
         </div>
+
+        <MarginNote
+          id="creative-note-3"
+          side="left"
+          lead="03 / Real projects"
+          anchor="prev"
+          arrowTop="44px"
+        >
+          Tutorials don't cover everything.
+        </MarginNote>
+      </section>
+
+      <!-- Selected Recognition -->
+      <section class="section">
+        <div class="section-heading has-subtitle">
+          <h2 class="section-title section-heading-copy">
+            Selected recognition.
+          </h2>
+
+          <span class="section-aside meta">2025–2026</span>
+        </div>
+
+        <div class="mt-5 divide-y divide-line border-t border-line">
+          {
+            achievements.map((achievement) => (
+              <article class="grid gap-(--gold-space-1) py-(--gold-space-4) min-[680px]:grid-cols-[118px_minmax(0,1fr)] min-[680px]:items-baseline min-[680px]:gap-x-(--gold-space-4)">
+                <p class="meta">{achievement.year}</p>
+
+                <div class="min-w-0">
+                  <h3 class="work-title">{achievement.title}</h3>
+
+                  <p class="meta mt-1">{achievement.subtitle}</p>
+
+                  <p class="work-description mt-2.5">
+                    {achievement.description}
+                  </p>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+
+        <MarginNote
+          id="creative-note-4"
+          side="right"
+          lead="04 / A few competitions"
+          anchor="prev"
+          arrowTop="26px"
+        >
+          Four competitions, four different problems.
+        </MarginNote>
+      </section>
+
+      <!-- Writing -->
+      <section class="section">
+        <h2 class="section-title">What I write about.</h2>
+
+        <p class="body-copy mt-5">
+          I use this space to write things down. Some posts are technical,
+          others are more personal. Mostly, it's a place for things I don't want
+          to forget or that don't quite fit in a project README.
+        </p>
+
+        <div class="mt-5 divide-y divide-line border-t border-line">
+          <article class="py-(--gold-space-4)">
+            <h3 class="work-title">Technology</h3>
+
+            <p class="work-description mt-1.5 max-w-[62ch]">
+              Things I'm learning or trying out, from software development to
+              AI. Sometimes it's a technical note; sometimes it's just something
+              I found interesting.
+            </p>
+          </article>
+
+          <article class="py-(--gold-space-4)">
+            <h3 class="work-title">Life</h3>
+
+            <p class="work-description mt-1.5 max-w-[62ch]">
+              Things I've experienced, random thoughts, and questions I haven't
+              quite figured out yet.
+            </p>
+          </article>
+
+          <article class="py-(--gold-space-4)">
+            <h3 class="work-title">Faith</h3>
+
+            <p class="work-description mt-1.5 max-w-[62ch]">
+              Notes on Catholic faith, liturgy, and doctrine. Usually, it's me
+              trying to make sense of something or put a thought into words.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Beyond Building -->
+      <section class="section">
+        <h2 class="section-title">Outside of work.</h2>
+
+        <div class="body-copy mt-5 space-y-4">
+          <p>
+            When I'm away from my desk, I'm usually around music. I play piano
+            and organ, and have spent the past few years playing for Catholic
+            liturgies.
+          </p>
+
+          <p>
+            My Catholic faith is a big part of my life, too. It influences what
+            I read, the questions I ask, and some of the things I write about
+            here.
+          </p>
+        </div>
+
+        <MarginNote
+          id="creative-note-5"
+          side="left"
+          lead="05 / The other keyboard"
+          anchor="prev"
+          arrowTop="14px"
+        >
+          Not all keyboards are mechanical.
+        </MarginNote>
+      </section>
+
+      <!-- Language -->
+      <aside
+        class="section note-aside border-l border-line-strong pl-(--gold-space-4)"
+      >
+        <p class="work-description mt-5">
+          <span class="text-ink">A note on language:</span>
+          I write in both English and Indonesian. It mostly depends on the subject
+          and which language feels right.
+        </p>
+      </aside>
+
+      <!-- Connect -->
+      <section class="section">
+        <h2 class="section-title">Let's connect.</h2>
+
+        <ul class="socials mt-5 flex flex-wrap gap-x-6 gap-y-2">
+          {
+            SOCIALS.map((social) => (
+              <li>
+                <a
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="quiet-link inline-flex items-center gap-1.5"
+                >
+                  <Icon name={social.icon} class="h-3.5 w-3.5 shrink-0" />
+                  {social.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+
+        <MarginNote
+          id="creative-note-6"
+          side="right"
+          lead="06 / Around the web"
+          anchor="prev"
+          arrowTop="6px"
+        >
+          I'm around here, too.
+        </MarginNote>
       </section>
     </main>
 
