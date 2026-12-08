@@ -10,31 +10,29 @@ import { Icon } from "astro-icon/components";
 const achievements = [
   {
     year: "2026",
-    title: "1st Place — Garuda Hacks 7.0",
-    subtitle: "Agriculture & Food Systems",
-    description:
-      "Built Harvey, a decision-support system for irrigation managers. It helps prioritize water distribution when water resources are limited.",
+    title: "1st place @ garuda hacks 7.0",
+    subtitle: "agriculture & food systems",
+    description: "harvey — a decision-support tool for irrigation management.",
   },
   {
     year: "2026",
-    title: "3rd Place — TechSprint Innovation Cup",
-    subtitle: "Business Plan Competition",
+    title: "3rd place @ techsprint innovation cup",
+    subtitle: "business plan competition",
     description:
-      "Presented SAJAK (SahabatPajak), a technology and business concept focused on making tax administration more accessible through automation.",
+      "sajak — making tax administration more accessible through automation.",
   },
   {
     year: "2025",
-    title: "4th Place — GEMASTIK XVIII 2025",
-    subtitle: "Software Development",
+    title: "4th place @ gemastik xviii",
+    subtitle: "software development",
     description:
-      "Represented BINUS University at the national finals with TemanNelayan, a project combining software engineering and marine data analysis to help small-scale fishermen identify safer fishing zones.",
+      "temannelayan — using marine data to help fishermen find safer fishing zones.",
   },
   {
     year: "2025",
-    title: "Top 5 — Pertamuda Seed & Scale by Pertamina",
-    subtitle: "Energy Optimization",
-    description:
-      "Recognized by Pertamina and Danantara Indonesia for HydroSmart, an IoT-based system designed to optimize water use in AI data centers.",
+    title: "top 5 @ pertamuda seed & scale",
+    subtitle: "energy optimization",
+    description: "hydrosmart — optimizing energy use in ai data centers.",
   },
 ];
 ---
@@ -42,7 +40,7 @@ const achievements = [
 <!doctype html>
 <html lang="en" data-theme="dark" data-proportion="golden">
   <head>
-    <BaseHead title={`${SITE_TITLE} | About`} description={SITE_DESCRIPTION} />
+    <BaseHead title={`${SITE_TITLE} | about`} description={SITE_DESCRIPTION} />
   </head>
 
   <body>
@@ -51,102 +49,30 @@ const achievements = [
     <main id="main" class="folio">
       <ColumnMeasure />
 
+      <!-- Introduction -->
       <section class="section">
-        <h1 class="display-text">A little about me.</h1>
-
-        <p class="body-copy mt-5">
-          I build software, experiment with ideas, and occasionally get carried
-          away with figuring out how things work.
-        </p>
-
-        <MarginNote
-          id="creative-note-1"
-          side="right"
-          lead="01 / The short version"
-          anchor="prev"
-          arrowTop="8px"
-        >
-          That's pretty much it.
-        </MarginNote>
-      </section>
-
-      <!-- About -->
-      <section class="section">
-        <h2 class="section-title">About me.</h2>
+        <h1 class="display-text">a little about me.</h1>
 
         <div class="body-copy mt-5 space-y-4">
           <p>
-            I'm a Computer Science student and software engineer. Over the past
-            few years, I've worked on web applications, internal tools, and
-            projects that go beyond the usual web stack.
+            i'm alva, a computer science student and software engineer. i've
+            worked on web applications, internal tools, and projects involving
+            machine learning, data, and hardware.
           </p>
 
           <p>
-            Some of that work has involved machine learning, data, and hardware.
-            I enjoy working across the stack, but I'm also interested in
-            understanding the problem itself: who's dealing with it, what they
-            actually need, and whether what I build helps.
-          </p>
-
-          <p>
-            I haven't settled on one particular field, and I'm not in a hurry
-            to. Software engineering is where I started, but I'm curious about
-            the different ways technology can be used to solve problems.
+            i'm interested in how technology can solve practical problems. i
+            usually explore new areas by building things and learning along the
+            way.
           </p>
         </div>
-
-        <MarginNote
-          id="creative-note-2"
-          side="left"
-          lead="02 / Still exploring"
-          anchor="prev"
-          arrowTop="10px"
-        >
-          Haven't picked just one lane.
-        </MarginNote>
       </section>
 
-      <!-- How I Build -->
-      <section class="section">
-        <h2 class="section-title">How I work.</h2>
-
-        <div class="body-copy mt-5 space-y-4">
-          <p>
-            I usually learn by building. A project tends to teach me things
-            tutorials don't: vague requirements, unexpected edge cases,
-            technical trade-offs, and all the little things that come up once
-            someone actually has to use the software.
-          </p>
-
-          <p>
-            Before I start coding, I try to understand what needs fixing. Then I
-            build, test, and adjust things as I go. I care about the
-            implementation, but there's not much point polishing something that
-            doesn't solve the right problem.
-          </p>
-
-          <p>
-            There's still plenty I don't know. That's part of why I keep
-            building things. There's always something else to figure out.
-          </p>
-        </div>
-
-        <MarginNote
-          id="creative-note-3"
-          side="left"
-          lead="03 / Real projects"
-          anchor="prev"
-          arrowTop="44px"
-        >
-          Tutorials don't cover everything.
-        </MarginNote>
-      </section>
-
-      <!-- Selected Recognition -->
+      <!-- Recognition -->
       <section class="section">
         <div class="section-heading has-subtitle">
           <h2 class="section-title section-heading-copy">
-            Selected recognition.
+            a few things along the way.
           </h2>
 
           <span class="section-aside meta">2025–2026</span>
@@ -173,100 +99,46 @@ const achievements = [
         </div>
 
         <MarginNote
-          id="creative-note-4"
+          id="about-note-1"
           side="right"
-          lead="04 / A few competitions"
+          lead="01 / along the way"
           anchor="prev"
           arrowTop="26px"
         >
-          Four competitions, four different problems.
+          different teams, different problems.
         </MarginNote>
       </section>
 
-      <!-- Writing -->
+      <!-- Beyond Software -->
       <section class="section">
-        <h2 class="section-title">What I write about.</h2>
-
-        <p class="body-copy mt-5">
-          I use this space to write things down. Some posts are technical,
-          others are more personal. Mostly, it's a place for things I don't want
-          to forget or that don't quite fit in a project README.
-        </p>
-
-        <div class="mt-5 divide-y divide-line border-t border-line">
-          <article class="py-(--gold-space-4)">
-            <h3 class="work-title">Technology</h3>
-
-            <p class="work-description mt-1.5 max-w-[62ch]">
-              Things I'm learning or trying out, from software development to
-              AI. Sometimes it's a technical note; sometimes it's just something
-              I found interesting.
-            </p>
-          </article>
-
-          <article class="py-(--gold-space-4)">
-            <h3 class="work-title">Life</h3>
-
-            <p class="work-description mt-1.5 max-w-[62ch]">
-              Things I've experienced, random thoughts, and questions I haven't
-              quite figured out yet.
-            </p>
-          </article>
-
-          <article class="py-(--gold-space-4)">
-            <h3 class="work-title">Faith</h3>
-
-            <p class="work-description mt-1.5 max-w-[62ch]">
-              Notes on Catholic faith, liturgy, and doctrine. Usually, it's me
-              trying to make sense of something or put a thought into words.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <!-- Beyond Building -->
-      <section class="section">
-        <h2 class="section-title">Outside of work.</h2>
+        <h2 class="section-title">outside of software.</h2>
 
         <div class="body-copy mt-5 space-y-4">
           <p>
-            When I'm away from my desk, I'm usually around music. I play piano
-            and organ, and have spent the past few years playing for Catholic
-            liturgies.
+            i'm also a pianist and church organist. i've spent the past few
+            years playing for Catholic liturgies.
           </p>
 
           <p>
-            My Catholic faith is a big part of my life, too. It influences what
-            I read, the questions I ask, and some of the things I write about
-            here.
+            my Catholic faith is an important part of my life, with a particular
+            interest in music, liturgy, and the traditions of the church.
           </p>
         </div>
 
         <MarginNote
-          id="creative-note-5"
+          id="about-note-2"
           side="left"
-          lead="05 / The other keyboard"
+          lead="02 / the other keyboard"
           anchor="prev"
           arrowTop="14px"
         >
-          Not all keyboards are mechanical.
+          not all keyboards are mechanical.
         </MarginNote>
       </section>
 
-      <!-- Language -->
-      <aside
-        class="section note-aside border-l border-line-strong pl-(--gold-space-4)"
-      >
-        <p class="work-description mt-5">
-          <span class="text-ink">A note on language:</span>
-          I write in both English and Indonesian. It mostly depends on the subject
-          and which language feels right.
-        </p>
-      </aside>
-
       <!-- Connect -->
       <section class="section">
-        <h2 class="section-title">Let's connect.</h2>
+        <h2 class="section-title">let's connect.</h2>
 
         <ul class="socials mt-5 flex flex-wrap gap-x-6 gap-y-2">
           {
@@ -285,16 +157,6 @@ const achievements = [
             ))
           }
         </ul>
-
-        <MarginNote
-          id="creative-note-6"
-          side="right"
-          lead="06 / Around the web"
-          anchor="prev"
-          arrowTop="6px"
-        >
-          I'm around here, too.
-        </MarginNote>
       </section>
     </main>
 

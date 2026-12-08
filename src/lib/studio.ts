@@ -29,47 +29,47 @@ export const STUDIO_STORAGE_KEY = "porto:studio";
 export const STUDIO_GROUPS: StudioGroup[] = [
   {
     key: "face",
-    label: "Display face",
+    label: "display face",
     options: [
       { value: "grotesk", label: "Bricolage", readout: "variable grotesque" },
       { value: "quiet", label: "Figtree", readout: "the body face" },
-      { value: "serif", label: "Old serif", readout: "Palatino, Georgia" },
-      { value: "mono", label: "Monospace", readout: "JetBrains Mono" },
+      { value: "serif", label: "old serif", readout: "Palatino, Georgia" },
+      { value: "mono", label: "monospace", readout: "JetBrains Mono" },
     ],
   },
   {
     key: "column",
-    label: "Column",
+    label: "column",
     options: [
-      { value: "narrow", label: "Narrow", readout: "544 px" },
-      { value: "standard", label: "Standard", readout: "600 px" },
-      { value: "wide", label: "Wide", readout: "660 px" },
+      { value: "narrow", label: "narrow", readout: "544 px" },
+      { value: "standard", label: "standard", readout: "600 px" },
+      { value: "wide", label: "wide", readout: "660 px" },
     ],
   },
   {
     key: "leading",
-    label: "Leading",
+    label: "leading",
     options: [
-      { value: "tight", label: "Tight", readout: "1.45" },
-      { value: "golden", label: "Golden", readout: "1.618" },
-      { value: "open", label: "Open", readout: "1.8" },
+      { value: "tight", label: "tight", readout: "1.45" },
+      { value: "golden", label: "golden", readout: "1.618" },
+      { value: "open", label: "open", readout: "1.8" },
     ],
   },
   {
     key: "rhythm",
-    label: "Section rhythm",
+    label: "section rhythm",
     options: [
-      { value: "close", label: "Close", readout: "27 px" },
-      { value: "balanced", label: "Balanced", readout: "44 px" },
-      { value: "airy", label: "Airy", readout: "72 px" },
+      { value: "close", label: "close", readout: "27 px" },
+      { value: "balanced", label: "balanced", readout: "44 px" },
+      { value: "airy", label: "airy", readout: "72 px" },
     ],
   },
   {
     key: "motion",
-    label: "Motion",
+    label: "motion",
     options: [
-      { value: "auto", label: "System", readout: "respects reduce-motion" },
-      { value: "off", label: "Off", readout: "0.01 ms" },
+      { value: "auto", label: "system", readout: "respects reduce-motion" },
+      { value: "off", label: "off", readout: "0.01 ms" },
     ],
   },
 ];
@@ -99,8 +99,8 @@ export interface StudioPreset {
 export const STUDIO_PRESETS: StudioPreset[] = [
   {
     id: "editorial",
-    label: "Editorial",
-    description: "Standard column, golden leading",
+    label: "editorial",
+    description: "standard column, golden leading",
     settings: {
       face: "grotesk",
       column: "standard",
@@ -111,8 +111,8 @@ export const STUDIO_PRESETS: StudioPreset[] = [
   },
   {
     id: "classic",
-    label: "Classic",
-    description: "Old serif, open & airy",
+    label: "classic",
+    description: "old serif, open & airy",
     settings: {
       face: "serif",
       column: "standard",
@@ -123,8 +123,8 @@ export const STUDIO_PRESETS: StudioPreset[] = [
   },
   {
     id: "compact",
-    label: "Compact",
-    description: "Narrow column, tight leading",
+    label: "compact",
+    description: "narrow column, tight leading",
     settings: {
       face: "quiet",
       column: "narrow",
@@ -135,8 +135,8 @@ export const STUDIO_PRESETS: StudioPreset[] = [
   },
   {
     id: "spacious",
-    label: "Spacious",
-    description: "Wide column, airy rhythm",
+    label: "spacious",
+    description: "wide column, airy rhythm",
     settings: {
       face: "grotesk",
       column: "wide",

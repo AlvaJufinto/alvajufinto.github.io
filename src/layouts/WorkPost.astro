@@ -23,23 +23,23 @@ const linkStyles = {
   },
   deployment: {
     icon: "mdi:rocket-launch",
-    label: "Live",
+    label: "live",
   },
   website: {
     icon: "mdi:web",
-    label: "Website",
+    label: "website",
   },
   figma: {
     icon: "mdi:figma",
-    label: "Figma",
+    label: "figma",
   },
   documentation: {
     icon: "mdi:file-document-outline",
-    label: "Docs",
+    label: "docs",
   },
   other: {
     icon: "mdi:open-in-new",
-    label: "Link",
+    label: "link",
   },
 };
 
@@ -160,7 +160,7 @@ const {
             <dl class="mt-9 grid gap-x-8 gap-y-6 border-y border-line py-6 sm:grid-cols-2">
               {category.length > 0 && (
                 <div>
-                  <dt class="label">Topics</dt>
+                  <dt class="label">topics</dt>
                   <dd class="mt-2 flex flex-wrap gap-1.5">
                     {category.map((item) => (
                       <span class="pill">{item}</span>
@@ -171,7 +171,7 @@ const {
 
               {tech.length > 0 && (
                 <div>
-                  <dt class="label">Stack</dt>
+                  <dt class="label">stack</dt>
                   <dd class="mt-2 flex flex-wrap gap-1.5">
                     {tech.map((item) => (
                       <span class="pill">{item}</span>
@@ -182,7 +182,7 @@ const {
 
               {links.length > 0 && (
                 <div class="sm:col-span-2">
-                  <dt class="label">Links</dt>
+                  <dt class="label">links</dt>
                   <dd class="mt-2 flex flex-wrap gap-x-5 gap-y-2">
                     {links.map((link) => {
                       const style = linkStyles[link.type] ?? linkStyles.other;
@@ -211,11 +211,11 @@ const {
         <MarginNote
           id="creative-note-1"
           side="right"
-          lead="01 / The spec sheet"
+          lead="01 / the spec sheet"
           anchor="prev"
           arrowTop="26px"
         >
-          The stuff I look for on other people's pages.
+          the stuff i look for on other people's pages.
         </MarginNote>
 
         <section class="markdown mt-10">

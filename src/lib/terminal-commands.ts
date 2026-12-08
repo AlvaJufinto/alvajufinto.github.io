@@ -462,7 +462,7 @@ function createCommands(): Command[] {
 
         output.push(
           spacer(),
-          dim("This terminal is an alternate interface to the website."),
+          dim("this terminal is an alternate interface to the website."),
         );
 
         print(output);
@@ -576,7 +576,7 @@ function createCommands(): Command[] {
 
         if (!action || action === "list") {
           if (!projects.length) {
-            print(dim("No projects found."));
+            print(dim("no projects found."));
             return;
           }
 
@@ -649,7 +649,7 @@ function createCommands(): Command[] {
 
         if (!action || action === "list") {
           if (!posts.length) {
-            print(dim("No blog posts found."));
+            print(dim("no blog posts found."));
             return;
           }
 
@@ -790,7 +790,7 @@ function createCommands(): Command[] {
         const socials = getSocialEntries();
 
         if (!socials.length) {
-          print(dim("No social links configured."));
+          print(dim("no social links configured."));
           return;
         }
 
@@ -813,7 +813,7 @@ function createCommands(): Command[] {
         const contact = data.contact;
 
         if (!contact) {
-          print(dim("No contact information configured."));
+          print(dim("no contact information configured."));
           return;
         }
 
@@ -824,7 +824,7 @@ function createCommands(): Command[] {
         );
 
         if (!entries.length) {
-          print(dim("No contact information configured."));
+          print(dim("no contact information configured."));
           return;
         }
 
@@ -1134,9 +1134,9 @@ export function initTerminal(terminalData: TerminalData): void {
   };
 
   const welcome: OutputLine[] = [
-    heading("TERMINAL"),
+    heading("terminal"),
     spacer(),
-    line("Welcome. Type `help` for commands · `exit` to leave."),
+    line("welcome. type `help` for commands · `exit` to leave."),
   ];
 
   print(welcome);

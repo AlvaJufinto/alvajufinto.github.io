@@ -1,12 +1,12 @@
 ---
 title: "LaperBang"
-description: "A demand-driven routing platform designed to help mobile street food vendors and consumers connect in real-time using geospatial clustering and smart demand aggregation."
+description: "a demand-driven platform connecting street food vendors and customers in real time."
 heroImage: "@/content/work/laperbang/banner.png"
 category:
-  - "Side Project"
-  - "Geospatial System"
-  - "Real-Time Platform"
-  - "Mobile Application"
+  - "side project"
+  - "geospatial system"
+  - "real-time platform"
+  - "mobile application"
 
 tech:
   - "Flutter"
@@ -19,22 +19,22 @@ tech:
   - "DBSCAN"
 
 links:
- - label: "Mobile App"
+ - label: "mobile app"
    type: "deployment"
    url: "https://drive.google.com/drive/folders/19rmixq3s4k9qErzVarf0hrL0Sfwfziz9?usp=sharing"
- - label: "Customer App Repo"
+ - label: "customer app repo"
    type: "github"
    url: "https://github.com/mumtazalwan/LaperBang"
- - label: "Seller App Repo"
+ - label: "seller app repo"
    type: "github"
    url: "https://github.com/mumtazalwan/LaperBang-Seller"
- - label: "Backend Repo"
+ - label: "backend repo"
    type: "github"
    url: "https://github.com/AlvaJufinto/LaperBang-BE"
- - label: "Pitchdeck"
+ - label: "pitchdeck"
    type: "documentation"
    url: "https://canva.link/89np65q28a8pb1y"
- - label: "Video"
+ - label: "video"
    type: "other"
    url: "https://drive.google.com/drive/folders/19rmixq3s4k9qErzVarf0hrL0Sfwfziz9?usp=sharing"
 
@@ -48,155 +48,54 @@ import Overview from "@/content/work/laperbang/overview.png"
 import EmbeddedPresentation from "@/components/ui/EmbeddedPresentation.astro"
 import { Image } from "astro:assets"
 
-<Banner title="Disclaimer">
-   You can see a whole article talking about the detailed architecture of LaperBang <a href="/blog/2026/june/how-i-built-laper-bang-backend-architecture/" target="_blank" rel="noopener noreferrer">HERE</a>, but I will focus more on general brief in this section.
+<Banner title="disclaimer">
+   the full backend write-up is <a href="/blog/2026/june/how-i-built-laper-bang-backend-architecture/" target="_blank" rel="noopener noreferrer">here</a>. this page stays at the product level.
 </Banner>
 
-<MarginNote id="creative-note-2" side="left" lead="02 / The long version" anchor="prev" arrowTop="14px">The idea first, the code in the article.</MarginNote>
+<MarginNote id="creative-note-2" side="left" lead="02 / the long version" anchor="prev" arrowTop="14px">the idea first. the code lives in the article.</MarginNote>
 
+## overview
 
-## LaperBang Overview
+LaperBang connects street food vendors with nearby customers. it does not deliver food; it shows vendors where the demand is.
 
-LaperBang is a location-based food discovery and vendor calling platform.
+a customer asks for something. nearby requests become one hotspot. a vendor moves toward it.
 
-The main idea is simple:
-
-> What if customers could tell nearby food vendors what they are craving, and vendors could move closer to real customer demand?
-
-Unlike a normal food delivery application, LaperBang does not focus on delivering food from a restaurant to a customer.
-
-Instead, LaperBang focuses on connecting:
-
-- Customers who have a food craving.
-- Mobile food vendors who are looking for potential customers.
-- Real-time location data between both sides.
-
-<br /> 
+<br />
 
 <Image src={Overview} alt="App Overview" />
 
-## The Problem
+## the problem
 
-Many mobile food vendors operate based on assumptions:
+vendors pick their spots by guesswork. customers cannot find the one thing they want. neither side knows where the other is.
 
-- They choose a location randomly.
-- They do not know where customers actually need them.
-- Customers often cannot find nearby vendors when they want specific food.
+## how it works
 
+- customers find nearby vendors, follow them, or send a request.
+- requests are grouped with DBSCAN.
+- the cluster goes to a suitable vendor, who accepts or rejects it.
+- both sides see live location updates.
 
-Example:
-
-A customer wants:
-
-> "I want iced coffee, but I don't know where the nearest vendor is."
-
-At the same time:
-
-A coffee vendor is moving around but does not know where potential customers are.
-
-
-LaperBang tries to solve this by creating a demand-driven system.
-
-
-## Core Concept
-
-The application has two main actors:
-
-### Customer
-
-The customer can:
-
-- Discover nearby vendors.
-- View vendor information.
-- Follow vendors for realtime tracking.
-- Send a request when they want a specific food.
-- Create a demand hotspot through clustering.
-
-
-### Vendor
-
-The vendor can:
-
-- Set their availability status.
-- Share their current location.
-- Receive customer demand requests.
-- Accept or reject generated clusters.
-- Move towards areas with higher demand.
-
-
-## How LaperBang Works
-
-The main flow:
-
-1. Customer opens the application.
-2. Backend finds nearby available vendors.
-3. Customer can follow or call a selected vendor.
-4. Customer requests a specific craving.
-5. Multiple nearby requests are grouped using DBSCAN clustering.
-6. Backend assigns the cluster to a suitable vendor.
-7. Vendor decides whether to accept or reject.
-8. Customer receives realtime updates from the vendor location.
-
-<MarginNote id="creative-note-3" side="right" lead="03 / Step five" anchor="prev" arrowTop="152px">Step 5 is the whole idea.</MarginNote>
+<MarginNote id="creative-note-3" side="right" lead="03 / step three" anchor="prev" arrowTop="152px">the clustering is the whole idea.</MarginNote>
 
 <EmbeddedPresentation link="https://www.canva.com/design/DAHMjNyCmqI/aUyDJbae5yPNYsamJIJRpg/view?embed" />
 
-## Why DBSCAN?
+## why DBSCAN
 
-<MarginNote id="creative-note-4" side="left" lead="04 / Not K-Means" anchor="prev" arrowTop="4px">DBSCAN, because nobody pre-counts hunger.</MarginNote>
+K-Means needs the number of clusters up front. demand does not work that way: a hotspot can appear anywhere, at any time. DBSCAN only needs a radius and a minimum number of requests.
 
-Traditional clustering methods like K-Means require knowing the number of clusters beforehand.
+<MarginNote id="creative-note-4" side="left" lead="04 / not K-Means" anchor="prev" arrowTop="4px">because nobody pre-counts hunger.</MarginNote>
 
-However, customer demand is unpredictable.
+## what i did
 
-A customer hotspot can appear anywhere and anytime.
+- system architecture and the real-time demand flow.
+- geospatial clustering with DBSCAN and PostGIS.
+- backend notifications and vendor matching.
+- mobile-first interaction design.
 
-DBSCAN fits better because it can detect:
+## stack
 
-- Dense areas of requests.
-- Minimum number of customers required.
-- Maximum distance between requests.
+Flutter, Node.js, Express.js, Pusher, Supabase, PostGIS, OpenStreetMap, DBSCAN.
 
-Example:
+## pitchdeck
 
-If several customers request food within a 10 meter radius, the system considers it a potential demand area.
-
-## Responsibilities
-
-- Designed the overall system architecture and real-time demand flow
-- Planned geospatial clustering implementation using DBSCAN
-- Structured backend communication and notification workflows
-- Designed mobile-first user interaction concepts
-- Planned integration between:
-  - Spatial database systems
-  - Real-time notifications
-  - Vendor matching logic
-  - Geospatial visualization systems
-
-
-## Impact
-
-LaperBang explores how geospatial intelligence and demand aggregation systems can improve informal urban food distribution ecosystems.
-
-Potential benefits include:
-- Faster discovery of mobile food vendors
-- More efficient vendor movement and fuel usage
-- Reduced idle roaming for vendors
-- Improved consumer convenience
-- Better utilization of real-time urban demand data
-
-
-
-## Key Takeaways
-
-This project strengthened experience in:
-- Real-time system architecture
-- Geospatial clustering algorithms
-- Spatial databases with PostGIS
-- Mobile-first platform design
-- Event-driven backend workflows
-- Designing scalable demand aggregation systems
-
-
-## Pitchdeck
 <EmbeddedPresentation link="https://www.canva.com/design/DAHJR520seU/jPu4e3JbJZNaGgpgjA5UOQ/view?embed" />

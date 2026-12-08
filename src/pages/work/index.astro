@@ -17,7 +17,7 @@ const works = (await getCollection("work"))
 <!doctype html>
 <html lang="en" data-theme="dark" data-proportion="golden">
   <head>
-    <BaseHead title={`${SITE_TITLE} | Work`} description={SITE_DESCRIPTION} />
+    <BaseHead title={`${SITE_TITLE} | work`} description={SITE_DESCRIPTION} />
   </head>
   <body>
     <Header />
@@ -26,9 +26,9 @@ const works = (await getCollection("work"))
       <ColumnMeasure />
 
       <section class="section">
-        <h1 class="display-text">Work</h1>
+        <h1 class="display-text">work</h1>
 
-        <p class="body-copy mt-5">My past projects and experiences.</p>
+        <p class="body-copy mt-5">past projects and experiences.</p>
 
         {
           works.length > 0 ? (
@@ -38,25 +38,25 @@ const works = (await getCollection("work"))
               ))}
             </div>
           ) : (
-            <p class="meta mt-8">No projects yet.</p>
+            <p class="meta mt-8">no projects yet.</p>
           )
         }
 
         <MarginNote
           id="creative-note-1"
           side="left"
-          lead="01 / Selected work"
+          lead="01 / selected work"
           anchor="prev"
           arrowTop="46px"
         >
-          I put a lot of work to these projects!
+          i put a lot of work into these.
         </MarginNote>
       </section>
 
       <section class="section">
-        <h2 class="section-title">Skills</h2>
+        <h2 class="section-title">skills</h2>
 
-        <p class="body-copy mt-5">Tools I work with.</p>
+        <p class="body-copy mt-5">tools i work with.</p>
 
         <div class="mt-5">
           <TechStack />
@@ -65,11 +65,11 @@ const works = (await getCollection("work"))
         <MarginNote
           id="creative-note-2"
           side="left"
-          lead="02 / Sorted by the job"
+          lead="02 / sorted by the job"
           anchor="prev"
           arrowTop="30px"
         >
-          Grouped by where the work happened.
+          grouped by where the work happened.
         </MarginNote>
       </section>
     </main>

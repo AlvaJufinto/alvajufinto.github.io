@@ -101,7 +101,7 @@ function effectiveMaxWidth(el: HTMLElement): string {
 function sectionLabel(el: HTMLElement, index: number): string {
   const heading = el.querySelector<HTMLElement>("h1, h2, h3");
   const text = heading?.textContent?.trim();
-  return text || `Section ${String(index + 1).padStart(2, "0")}`;
+  return text || `section ${String(index + 1).padStart(2, "0")}`;
 }
 
 export function mountInspector(deps: InspectorDeps): Inspector {
@@ -389,15 +389,15 @@ export function mountInspector(deps: InspectorDeps): Inspector {
     const maxWidth = effectiveMaxWidth(selected);
 
     const rows: Array<[string, string]> = [
-      ["Width", px(Math.round(box.width))],
-      ["Max width", maxWidth === "none" ? "—" : maxWidth],
-      ["Height", px(Math.round(box.height))],
-      ["Top spacing", px(Math.round(gapAbove))],
-      ["Bottom spacing", px(Math.round(gapBelow))],
-      ["Alignment", cs.textAlign],
+      ["width", px(Math.round(box.width))],
+      ["max width", maxWidth === "none" ? "—" : maxWidth],
+      ["height", px(Math.round(box.height))],
+      ["top spacing", px(Math.round(gapAbove))],
+      ["bottom spacing", px(Math.round(gapBelow))],
+      ["alignment", cs.textAlign],
     ];
 
-    const label = index >= 0 ? labels[index] : "Section";
+    const label = index >= 0 ? labels[index] : "section";
     const table = document.createElement("table");
     table.className = "so-info-table";
 

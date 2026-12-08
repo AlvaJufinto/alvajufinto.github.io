@@ -10,6 +10,11 @@ import Footer from "@/components/ui/Footer.astro";
 import Header from "@/components/ui/Header.astro";
 import MarginNote from "@/components/ui/MarginNote.astro";
 import ProfileImg from "@/assets/personal/profile.png";
+
+import GarudaHacks from "@/assets/icons/tech/garudahacks.png";
+import AppleDev from "@/assets/icons/tech/apple-dev.png";
+import Happy5 from "@/assets/icons/tech/happy5.png";
+
 import { CONTACT, SITE_DESCRIPTION, SITE_TITLE, SOCIALS } from "@/consts";
 
 const posts = (await getCollection("blog"))
@@ -34,56 +39,82 @@ const posts = (await getCollection("blog"))
           src={ProfileImg}
           width={320}
           class="h-32 w-32 rounded-full object-cover min-[680px]:h-40 min-[680px]:w-40"
-          alt="Portrait of Alva Jufinto"
+          alt="Portrait of me"
         />
 
         <MarginNote
           id="creative-note-1"
           side="left"
-          lead="01 / The portrait"
+          lead="01 / the portrait"
           anchor="prev"
           arrowTop="34px"
         >
-          Hi, this i me!
+          hi, this is me!
         </MarginNote>
 
-        <h1 class="display-text mt-6">
-          Hi, I’m Alva - I build systems, products, and ideas into something
-          usable.
-        </h1>
+        <h1 class="display-text mt-6">hi, i’m alva!</h1>
 
         <MarginNote
           id="creative-note-2"
           side="right"
-          lead="02 / Three nouns"
+          lead="02 / what i'm doing now"
           anchor="prev"
           arrowTop="34px"
         >
-          Three nouns, no job title.
+          the current short list.
         </MarginNote>
 
         <div class="body-copy mt-5 space-y-4">
-          <p>
-            I believe in the power of creation and the impact we can have
-            through our work.
-          </p>
+          <div class="flex flex-col gap-2">
+            <span>
+              - ios developer @
+              <a
+                href="https://developeracademy.apps.binus.ac.id/"
+                target="_blank"
+                rel="noopener noreferrer">apple developer academy</a
+              >
+              <Image
+                src={AppleDev}
+                width={100}
+                class="w-6 rounded object-cover inline border border-slate-100"
+                alt="apple developer academy"
+              />
 
-          <p>
-            This space is where I document what I’m building, what I’m learning,
-            and how I think. I'll be sharing my thoughts, projects, and anything
-            else that I find interesting. Stay tuned!
-          </p>
+              cohort 10 (2027)
+            </span>
+            <span>
+              - tech and hack coordinator @
+              <a
+                href="https://www.garudahacks.com/"
+                target="_blank"
+                rel="noopener noreferrer">garuda hacks</a
+              >
+
+              <Image
+                src={GarudaHacks}
+                width={100}
+                class="w-6 rounded object-cover inline"
+                alt="garuda hacks"
+              />
+              , southeast asia's largest hackathon
+            </span>
+            <span>
+              - ex. software engineer @
+              <a
+                href="https://www.happy5.co/"
+                target="_blank"
+                rel="noopener noreferrer">happy5</a
+              >
+
+              <Image
+                src={Happy5}
+                width={100}
+                class="w-6 rounded object-cover inline"
+                alt="happy5"
+              />
+            </span>
+          </div>
         </div>
-
-        <MarginNote
-          id="creative-note-3"
-          side="right"
-          lead="03 / A paragraph"
-          top="196px"
-          anchor="#main .body-copy"
-        >
-          What you can expect from my blog.
-        </MarginNote>
 
         <a
           href={CONTACT.resume}
@@ -91,7 +122,7 @@ const posts = (await getCollection("blog"))
           rel="noopener noreferrer"
           class="mt-6 inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line px-4 py-1.5 text-sm text-ink no-underline transition-colors hover:border-line-strong"
         >
-          View CV
+          view cv
           <Icon name="mdi:arrow-top-right" class="h-3.5 w-3.5 shrink-0" />
         </a>
 
@@ -116,23 +147,23 @@ const posts = (await getCollection("blog"))
         <MarginNote
           id="creative-note-4"
           side="left"
-          lead="04 / No form"
+          lead="03 / no form"
           anchor="prev"
           arrowTop="6px"
         >
-          No contact form here. Just pick a link.
+          no contact form here. just pick a link.
         </MarginNote>
       </section>
 
       <section class="section">
         <div class="section-heading has-subtitle">
-          <h2 class="section-title section-heading-copy">Recent writing</h2>
+          <h2 class="section-title section-heading-copy">recent writing</h2>
 
           <a
             href="/blog"
             class="section-aside quiet-link selection-control relative"
           >
-            All writing
+            all writing
           </a>
         </div>
 
@@ -143,11 +174,11 @@ const posts = (await getCollection("blog"))
         <MarginNote
           id="creative-note-5"
           side="right"
-          lead="05 / Just the newest"
+          lead="04 / just the newest"
           anchor="prev"
           arrowTop="30px"
         >
-          The newest three; the blog has the rest.
+          the newest three; the blog has the rest.
         </MarginNote>
       </section>
     </main>

@@ -6,18 +6,18 @@ import { STUDIO_GROUPS, STUDIO_PRESETS } from "@/lib/studio";
  * section headings, then the inspector. Ordering lives here — STUDIO_GROUPS
  * stays the single source of truth for the settings themselves. */
 const panelSections: { label: string; keys: string[] }[] = [
-  { label: "Typography", keys: ["face", "leading"] },
-  { label: "Layout", keys: ["column", "rhythm"] },
-  { label: "Motion", keys: ["motion"] },
+  { label: "typography", keys: ["face", "leading"] },
+  { label: "layout", keys: ["column", "rhythm"] },
+  { label: "motion", keys: ["motion"] },
 ];
 
 const inspectorOptions: { key: string; label: string }[] = [
-  { key: "outlines", label: "Outlines" },
-  { key: "dimensions", label: "Dimensions" },
-  { key: "spacing", label: "Spacing" },
-  { key: "ruler", label: "Ruler" },
-  { key: "columns", label: "Column guides" },
-  { key: "baseline", label: "Line grid" },
+  { key: "outlines", label: "outlines" },
+  { key: "dimensions", label: "dimensions" },
+  { key: "spacing", label: "spacing" },
+  { key: "ruler", label: "ruler" },
+  { key: "columns", label: "column guides" },
+  { key: "baseline", label: "line grid" },
 ];
 ---
 
@@ -33,7 +33,7 @@ const inspectorOptions: { key: string; label: string }[] = [
   aria-controls="studio-panel"
 >
   <Icon name="mdi:format-size" class="h-5 w-5" />
-  <span class="studio-tooltip" aria-hidden="true">Design controls</span>
+  <span class="studio-tooltip" aria-hidden="true">design controls</span>
 </button>
 
 <div
@@ -51,9 +51,9 @@ const inspectorOptions: { key: string; label: string }[] = [
     aria-label="Move panel"
     title="Drag to move · arrow keys to nudge · Home and End dock to an edge"
   >
-    <h2 id="studio-title" class="studio-title">Design</h2>
+    <h2 id="studio-title" class="studio-title">design</h2>
     <p class="studio-sub">
-      Face, column, leading, rhythm &amp; motion, applied live.
+      face, column, leading, rhythm &amp; motion, applied live.
     </p>
   </header>
 
@@ -61,7 +61,7 @@ const inspectorOptions: { key: string; label: string }[] = [
   <div class="studio-fields">
     <div class="studio-block">
       <p class="studio-legend">
-        <span class="studio-legend-label">Presets</span>
+        <span class="studio-legend-label">presets</span>
         <span class="studio-live" id="studio-preset-state">—</span>
       </p>
 
@@ -166,16 +166,16 @@ const inspectorOptions: { key: string; label: string }[] = [
     <!-- Inspector -->
     <div class="studio-block">
       <p class="studio-legend">
-        <span class="studio-legend-label">Inspector</span>
-        <span class="studio-live" id="studio-inspector-state">Off</span>
+        <span class="studio-legend-label">inspector</span>
+        <span class="studio-live" id="studio-inspector-state">off</span>
       </p>
 
       <p class="studio-inspector-copy">
-        Measure the page itself: click a section to read its layout below.
+        measure the page itself: click a section to read its layout below.
       </p>
 
       <label class="studio-toggle-row">
-        <span class="studio-toggle-row-label">Inspector</span>
+        <span class="studio-toggle-row-label">inspector</span>
         <input
           class="studio-switch-input"
           type="checkbox"
@@ -214,7 +214,7 @@ const inspectorOptions: { key: string; label: string }[] = [
       id="studio-reset"
       class="studio-action selection-control"
     >
-      Reset
+      reset
     </button>
 
     <button
@@ -222,7 +222,7 @@ const inspectorOptions: { key: string; label: string }[] = [
       id="studio-close"
       class="studio-action selection-control"
     >
-      Close
+      close
     </button>
   </footer>
 </div>
@@ -459,7 +459,7 @@ const inspectorOptions: { key: string; label: string }[] = [
       inspector.setActive(on);
 
       const state = document.getElementById("studio-inspector-state");
-      if (state) state.textContent = on ? "On" : "Off";
+      if (state) state.textContent = on ? "on" : "off";
 
       for (const input of panel.querySelectorAll<HTMLInputElement>(
         "[data-inspector]",
@@ -476,7 +476,7 @@ const inspectorOptions: { key: string; label: string }[] = [
       const preset = matchPreset(settings);
 
       const state = document.getElementById("studio-preset-state");
-      if (state) state.textContent = preset ? preset.label : "Custom";
+      if (state) state.textContent = preset ? preset.label : "custom";
 
       for (const input of panel.querySelectorAll<HTMLInputElement>(
         'input[name="studio-preset"]',

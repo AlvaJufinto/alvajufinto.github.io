@@ -3,19 +3,19 @@
 // Place any global data in this file.
 // You can import this data from anywhere in your site by using the import keyword.
 
-export const SITE_TITLE = "Alva's";
+export const SITE_TITLE = "alva's";
 export const SITE_URL = "https://alvajufinto.github.io";
-export const SITE_DESCRIPTION = "Stanislaus Alva Jufinto Personal Website";
-export const AUTHOR_NAME = "Stanislaus Alva Jufinto";
+export const SITE_DESCRIPTION = "personal website of stanislaus alva jufinto";
+export const AUTHOR_NAME = "stanislaus alva jufinto";
 
 export const SOCIALS = [
   {
-    label: "GitHub",
+    label: "gitHub",
     href: "https://github.com/AlvaJufinto",
     icon: "mdi:github",
   },
   {
-    label: "LinkedIn",
+    label: "linkedin",
     href: "https://www.linkedin.com/in/alva-jufinto/",
     icon: "mdi:linkedin",
   },
@@ -34,29 +34,29 @@ export const CONTACT = {
 
 export const PROFILE = {
   name: AUTHOR_NAME,
-  role: "Computer Science student & software engineer",
+  role: "computer science student & software engineer",
   location: "Jakarta, Indonesia",
-  bio: "I build software, experiment with ideas, and occasionally get carried away with figuring out how things work.",
+  bio: "i build software, experiment with ideas, and occasionally get carried away with figuring out how things work.",
 };
 
 export const SITE_SECTIONS = [
   {
-    label: "Work",
+    label: "work",
     href: "/work",
   },
   {
-    label: "Blog",
+    label: "blog",
     href: "/blog",
   },
   {
-    label: "About",
+    label: "about",
     href: "/about",
   },
 ];
 
 export const TECH_STACK = [
   {
-    type: "Frontend",
+    type: "frontend",
     stack: [
       {
         name: "React",
@@ -91,7 +91,7 @@ export const TECH_STACK = [
     ],
   },
   {
-    type: "Backend",
+    type: "backend",
     stack: [
       {
         name: "Node.js",
@@ -111,7 +111,7 @@ export const TECH_STACK = [
     ],
   },
   {
-    type: "Database",
+    type: "database",
     stack: [
       {
         name: "MySQL",
@@ -131,7 +131,7 @@ export const TECH_STACK = [
     ],
   },
   {
-    type: "Tools",
+    type: "tools",
     stack: [
       {
         name: "Google Gemini",
